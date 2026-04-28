@@ -1,6 +1,8 @@
 # Chatli
 
-A web based chat interface for any CLI program.
+A web based chat interface for any CLI AI harness.
+
+Built specifically for an AI chat harness CLI like Ollama, Claude Code, Codex, or Open Code, but probably workable with any interactive CLI.
 
 A server runs in the background and launches any CLI and pipes that to the web based chat interface.
 
